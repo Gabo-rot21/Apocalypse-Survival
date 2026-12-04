@@ -1,0 +1,32 @@
+[
+  {
+    "id": "seed_1",
+    "name": "Comandante Vance",
+    "score": 2450,
+    "days": 9,
+    "zombiesKilled": 64,
+    "level": 6,
+    "mode": "online",
+    "updatedAt": 1796127868400
+  },
+  {
+    "id": "seed_2",
+    "name": "Elena Mercer",
+    "score": 1780,
+    "days": 6,
+    "zombiesKilled": 48,
+    "level": 5,
+    "mode": "solo",
+    "updatedAt": 1796171068400
+  },
+  {
+    "id": "seed_3",
+    "name": "Kaelen",
+    "score": 1120,
+    "days": 4,
+    "zombiesKilled": 31,
+    "level": 4,
+    "mode": "online",
+    "updatedAt": 1796196268400
+  }
+]

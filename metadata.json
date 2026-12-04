@@ -1,0 +1,6 @@
+{
+  "name": "APOCALYPSE SURVIVAL",
+  "description": "A 2D top-down post-apocalyptic survival game featuring open-world exploration across six regions, base building, crafting, NPCs, dynamic weather, and progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
